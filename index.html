@@ -201,6 +201,44 @@
   .dm .b.me { justify-self: end; background: var(--espresso); color: var(--limestone); border: 0; border-radius: 14px 14px 4px 14px; }
   .dm .seen { justify-self: end; font: 500 11px/1 var(--mono); color: var(--dusk); }
 
+  /* Real platform looks, only inside the chat illustrations */
+  .src { display: inline-grid; place-items: center; height: 18px; padding: 0 6px; margin-left: 6px; border-radius: 5px; font: 700 10px/1 var(--sans); letter-spacing: .02em; color: #fff; vertical-align: 1px; }
+  .src.ig { background: linear-gradient(45deg, #F58529, #DD2A7B 45%, #8134AF 75%, #515BD4); }
+  .src.wa { background: #25D366; }
+  .ig-dm { background: #fff; border: 1px solid #EFEFEF; border-radius: 12px; padding: 14px; display: grid; gap: 8px; margin-bottom: 26px; }
+  .ig-dm .top { display: flex; align-items: center; gap: 9px; font: 600 13px/1 var(--sans); color: #000; padding-bottom: 10px; border-bottom: 1px solid #EFEFEF; }
+  .ig-dm .ring { width: 28px; height: 28px; border-radius: 50%; padding: 2px; background: linear-gradient(45deg, #F58529, #DD2A7B, #8134AF); }
+  .ig-dm .ring span { display: grid; place-items: center; width: 100%; height: 100%; border-radius: 50%; background: #fff; border: 2px solid #fff; font-size: 10px; color: #262626; background-clip: padding-box; box-shadow: inset 0 0 0 20px #DBDBDB; }
+  .ig-dm .top small { margin-left: auto; font: 500 11px/1 var(--sans); color: #8E8E8E; }
+  .ig-dm .b { justify-self: start; background: #EFEFEF; color: #000; border-radius: 18px; padding: 9px 13px; font-size: 14px; }
+  .ig-dm .seen { justify-self: end; font: 500 11px/1 var(--sans); color: #8E8E8E; }
+  .wa-chat { border-radius: 12px; overflow: hidden; margin-bottom: 26px; border: 1px solid #E9EDEF; }
+  .wa-chat .top { display: flex; align-items: center; gap: 9px; background: #008069; color: #fff; padding: 10px 12px; font: 600 13px/1 var(--sans); }
+  .wa-chat .top .a { width: 26px; height: 26px; border-radius: 50%; background: #DFE5E7; color: #54656F; display: grid; place-items: center; font-size: 10px; }
+  .wa-chat .body { background: #EFEAE2; padding: 12px; display: grid; gap: 6px; }
+  .wa-chat .day { justify-self: center; background: #fff; color: #54656F; font: 500 11px/1 var(--sans); padding: 5px 9px; border-radius: 7px; box-shadow: 0 1px 0 rgba(11,20,26,.08); }
+  .wa-chat .b { justify-self: end; background: #D9FDD3; color: #111B21; border-radius: 8px 0 8px 8px; padding: 7px 9px 6px; font-size: 14px; box-shadow: 0 1px 0 rgba(11,20,26,.1); }
+  .wa-chat .b i { font: 400 11px/1 var(--sans); color: #667781; margin-left: 8px; font-style: normal; }
+  .wa-chat .b i b { color: #53BDEB; font-weight: 700; letter-spacing: -3px; margin-left: 3px; }
+  .wa-chat .note { justify-self: end; font: 500 11px/1 var(--sans); color: #667781; }
+
+  /* The human section */
+  .human { padding-bottom: 0; }
+  .human-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 72px; align-items: center; }
+  .founder-card { background: var(--white); border: 1px solid var(--line); border-radius: 20px; padding: 32px; box-shadow: var(--shadow); display: grid; grid-template-columns: 72px 1fr; gap: 16px 18px; align-items: center; }
+  .founder-card .ph { width: 72px; height: 72px; border-radius: 50%; background: var(--espresso); color: var(--limestone); display: grid; place-items: center; font: 700 30px/1 var(--slab); box-shadow: 0 0 0 4px var(--sandstone-soft); }
+  .founder-card b { display: block; font: 600 18px/1.2 var(--sans); } .founder-card span { color: var(--stone); font-size: 14px; }
+  .founder-card p { grid-column: 1 / -1; font-size: 17px; line-height: 1.55; color: var(--ink-2); border-top: 1px solid var(--line); padding-top: 18px; }
+  .human .sub { margin-top: 16px; color: var(--stone); font-size: 18px; }
+  .ticks { list-style: none; padding: 0; margin: 24px 0 0; display: grid; gap: 10px; }
+  .ticks li { display: flex; gap: 10px; align-items: baseline; font-weight: 500; }
+  .ticks li::before { content: "✓"; color: var(--green); font-weight: 700; }
+  .platforms { margin-top: 20px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 24px; background: var(--white); border: 1px solid var(--line); border-radius: 16px; padding: 20px 26px; color: var(--ink-2); }
+  .platforms b { color: var(--espresso); } .platforms > div:first-child { flex: 1 1 420px; }
+  .platforms .logos { display: flex; gap: 8px; align-items: center; } .platforms .src { height: 26px; padding: 0 10px; font-size: 12px; margin: 0; }
+  .platforms .more { font: 600 12px/26px var(--sans); color: var(--stone); border: 1px dashed #C8BFB3; border-radius: 6px; padding: 0 10px; }
+  .role { font: 600 11px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--sandstone-ink); margin-bottom: 12px; }
+
   /* Steps */
   .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
   .step { background: var(--white); border-radius: 16px; padding: 28px; border: 1px solid var(--line); }
@@ -295,7 +333,7 @@
     .grid3, .steps { grid-template-columns: 1fr; }
     .bento { grid-template-columns: 1fr; } .s4, .s3, .s2 { grid-column: auto; }
     .who { grid-template-columns: 1fr 1fr; }
-    .ctrl, .faq { grid-template-columns: 1fr; gap: 40px; } .faq .stick { position: static; }
+    .ctrl, .faq, .human-grid { grid-template-columns: 1fr; gap: 40px; } .faq .stick { position: static; }
   }
   @media (max-width: 720px) {
     body { font-size: 16px; padding-bottom: 76px; }
@@ -337,12 +375,12 @@
       <div class="copy">
         <p class="pill rise"><b>NEW</b> Works inside Grok Bot and Muse</p>
         <h1 id="hero-title" class="rise d1">Operate like you have <em>a&nbsp;team.</em></h1>
-        <p class="lead rise d2">Midstone reads your Instagram and WhatsApp chats, remembers every client, tells you who is waiting and writes your replies. Right inside the AI assistant you already use.</p>
+        <p class="lead rise d2">Your own team of AI teammates. They read your chats, remember every client, tell you who's waiting and who to chase, and write your replies, so no one who messaged you is forgotten. Set up with you, by a real person.</p>
         <div class="actions rise d3">
           <a class="btn light" href="https://app.midstone.cc/signup.html">Start free <span class="arrow" aria-hidden="true">→</span></a>
           <a class="btn ghost" href="#how">See how it works</a>
         </div>
-        <p class="assure rise d3"><span>Free during early access</span><span>About 15 minutes to set up</span><span>Read only</span></p>
+        <p class="assure rise d3"><span>Free during early access</span><span>Set up with you on a call</span><span>You approve every reply</span></p>
       </div>
 
       <figure class="stage rise d4" aria-label="Illustration: an owner asks their assistant who is waiting on them">
@@ -368,10 +406,10 @@
                 <div class="who"><img src="/assets/midstone-mark-reversed.svg" alt="">Midstone</div>
                 <p>4 people are waiting on you. Longest wait first:</p>
                 <div class="rows">
-                  <div class="row"><span class="av" style="background:var(--av2)">DT</span><span><span class="name">Daniel Tan<small>IG</small></span><span class="snip">Is the 8-week plan still open for January?</span></span><span class="wait">2d</span><span class="chip amber">Waiting 2 days</span></div>
-                  <div class="row"><span class="av" style="background:var(--av1)">PR</span><span><span class="name">Priya<small>WA</small></span><span class="snip">What's the price for two people?</span></span><span class="wait">19h</span><span class="chip blue">Asked your price</span></div>
-                  <div class="row"><span class="av" style="background:var(--av4)">ML</span><span><span class="name">Mei Ling<small>IG</small></span><span class="snip">Can I do evenings only?</span></span><span class="wait">6h</span><span class="chip green">Draft ready</span></div>
-                  <div class="row"><span class="av" style="background:var(--av5)">JK</span><span><span class="name">Jordan<small>WA</small></span><span class="snip">Thanks! Will confirm tomorrow</span></span><span class="wait">3h</span><span class="chip grey">Maybe no reply needed</span></div>
+                  <div class="row"><span class="av" style="background:var(--av2)">DT</span><span><span class="name">Daniel Tan<span class="src ig">IG</span></span><span class="snip">Is the 8-week plan still open for January?</span></span><span class="wait">2d</span><span class="chip amber">Waiting 2 days</span></div>
+                  <div class="row"><span class="av" style="background:var(--av1)">PR</span><span><span class="name">Priya<span class="src wa">WA</span></span><span class="snip">What's the price for two people?</span></span><span class="wait">19h</span><span class="chip blue">Asked your price</span></div>
+                  <div class="row"><span class="av" style="background:var(--av4)">ML</span><span><span class="name">Mei Ling<span class="src ig">IG</span></span><span class="snip">Can I do evenings only?</span></span><span class="wait">6h</span><span class="chip green">Draft ready</span></div>
+                  <div class="row"><span class="av" style="background:var(--av5)">JK</span><span><span class="name">Jordan<span class="src wa">WA</span></span><span class="snip">Thanks! Will confirm tomorrow</span></span><span class="wait">3h</span><span class="chip grey">Maybe no reply needed</span></div>
                 </div>
                 <span class="typing" aria-hidden="true"><i></i><i></i><i></i></span>
               </div>
@@ -401,21 +439,41 @@
     </div>
   </section>
 
+  <section class="human" aria-labelledby="human-title">
+    <div class="wrap human-grid">
+      <div class="founder-card" aria-hidden="true">
+        <div class="ph">T</div>
+        <div><b>Thien</b><span>Founder, Midstone</span></div>
+        <p>"We're not building a faceless SaaS. I set it up with you, and I build the teammates your business needs."</p>
+      </div>
+      <div>
+        <p class="eyebrow">A real person, not a help page</p>
+        <h2 id="human-title">Set up with you, by a real person.</h2>
+        <p class="sub">Most AI tools hand you a login and wish you luck. With Midstone, Thien, the founder, joins you on a short call. He connects your chats with you, asks how you sell, and builds teammates for the jobs only your business has.</p>
+        <ul class="ticks">
+          <li>Your first question answered together, on the call</li>
+          <li>Teammates built around how you work</li>
+          <li>A real person to message when something's off</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
   <section aria-labelledby="slips">
     <div class="wrap">
-      <div class="head"><p class="eyebrow">Where sales slip</p><h2 id="slips">The chats that slip when you're busy.</h2></div>
+      <div class="head"><p class="eyebrow">Running it alone</p><h2 id="slips">You're doing a whole team's job.</h2><p class="sub">Replying, remembering, chasing, counting. On your own, something always slips.</p></div>
       <div class="grid3">
         <article class="card">
-          <div class="dm" aria-hidden="true"><div class="meta"><span>Instagram</span><span>11:04 pm</span></div><div class="b">Hi! Do you still have slots this month?</div><span class="seen">Seen</span></div>
+          <div class="ig-dm" aria-hidden="true"><div class="top"><span class="ring"><span>AL</span></span>alicia.lim<small>11:04 pm</small></div><div class="b">Hi! Do you still have slots this month?</div><span class="seen">Seen</span></div>
           <h3>The DM you saw at 11pm and forgot.</h3><p>By morning it was buried under new chats.</p>
         </article>
         <article class="card">
-          <div class="dm" aria-hidden="true"><div class="meta"><span>WhatsApp</span><span>Mon</span></div><div class="b me">It's $380 for the package.</div><span class="seen">Read · no reply for 6 days</span></div>
+          <div class="wa-chat" aria-hidden="true"><div class="top"><span class="a">RK</span>Rachel</div><div class="body"><span class="day">Monday</span><div class="b">It's $380 for the package.<i>4:12 pm<b>✓✓</b></i></div><span class="note">Read. No reply for 6 days.</span></div></div>
           <h3>The lead who went quiet after your price.</h3><p>You meant to follow up. A week went by.</p>
         </article>
         <article class="card">
-          <div class="dm" aria-hidden="true"><div class="meta"><span>This month</span><span>DMs</span></div><div class="b">120 chats started</div><div class="b me">9 paid</div></div>
-          <h3>No idea where people drop off.</h3><p>Plenty of chats start. Few end in a sale. You can't see why.</p>
+          <div class="dm" aria-hidden="true"><div class="meta"><span>Your notes</span><span>somewhere</span></div><div class="b">Mei Ling: evenings only?</div><div class="b">Ben: send plan by Fri</div><div class="b">Priya: paid or not??</div></div>
+          <h3>Every client lives in your head.</h3><p>Who wanted evenings, who's paid, who you promised a plan to. Until you forget one.</p>
         </article>
       </div>
     </div>
@@ -438,30 +496,30 @@
           <div class="ui" aria-hidden="true"><div class="r">Who should I chase today?</div><div class="r">3 drafts ready <span class="chip green">Tap to send</span></div></div>
         </div>
       </div>
-      <div class="founder">
-        <span class="m"><img src="/assets/midstone-mark-reversed.svg" alt=""></span>
-        <p><b>A real person sets it up with you.</b> Thien, the founder, joins you on a short call to get you running and to build teammates for the jobs only your business has.</p>
+      <div class="platforms">
+        <div><b>Instagram and WhatsApp, built in.</b> Sell somewhere else too? Tell Thien on your call and we connect it.</div>
+        <div class="logos" aria-hidden="true"><span class="src ig">Instagram</span><span class="src wa">WhatsApp</span><span class="more">+ where you sell</span></div>
       </div>
     </div>
   </section>
 
   <section id="what" aria-labelledby="what-title">
     <div class="wrap">
-      <div class="head"><p class="eyebrow">What it does</p><h2 id="what-title">A brain that remembers. Teammates that keep up.</h2></div>
+      <div class="head"><p class="eyebrow">Meet your team</p><h2 id="what-title">Six teammates. One question away.</h2><p class="sub">They share one brain: every client and every chat. You just ask in Grok Bot or Muse.</p></div>
       <div class="bento">
         <article class="card s4">
-          <h3>Knows who is waiting on you.</h3><p>Everyone waiting for your reply, across Instagram and WhatsApp, longest wait first.</p>
+          <p class="role">Inbox teammate</p><h3>Knows who is waiting on you.</h3><p>Everyone waiting for your reply, across Instagram and WhatsApp, longest wait first.</p>
           <div class="vis" aria-hidden="true"><div class="rows">
-            <div class="row"><span class="av" style="background:var(--av3)">AR</span><span><span class="name">Aisha<small>IG</small></span><span class="snip">Do you do couples sessions?</span></span><span class="wait">1d</span><span class="chip amber">Waiting 1 day</span></div>
-            <div class="row"><span class="av" style="background:var(--av2)">BK</span><span><span class="name">Ben<small>WA</small></span><span class="snip">Sent you the form just now</span></span><span class="wait">2h</span><span class="chip green">Draft ready</span></div>
+            <div class="row"><span class="av" style="background:var(--av3)">AR</span><span><span class="name">Aisha<span class="src ig">IG</span></span><span class="snip">Do you do couples sessions?</span></span><span class="wait">1d</span><span class="chip amber">Waiting 1 day</span></div>
+            <div class="row"><span class="av" style="background:var(--av2)">BK</span><span><span class="name">Ben<span class="src wa">WA</span></span><span class="snip">Sent you the form just now</span></span><span class="wait">2h</span><span class="chip green">Draft ready</span></div>
           </div></div>
         </article>
         <article class="card s2">
-          <h3>Remembers every client.</h3><p>What they asked, what you promised, your notes.</p>
+          <p class="role">Memory teammate</p><h3>Remembers every client.</h3><p>What they asked, what you promised, your notes.</p>
           <div class="vis" aria-hidden="true"><div class="client"><div class="top"><span class="av" style="background:var(--av4);width:28px;height:28px;font-size:11px">ML</span>Mei Ling</div><div class="tags"><span class="tag">Prefers evenings</span><span class="tag">8-week plan</span><span class="tag">Birthday 3 Jan</span></div></div></div>
         </article>
         <article class="card s3">
-          <h3>Shows where your sales leak.</h3><p>Your DM funnel, step by step, with the one fix to make first.</p>
+          <p class="role">Numbers teammate</p><h3>Shows where your sales leak.</h3><p>Your DM funnel, step by step, with the one fix to make first.</p>
           <div class="vis funnel" aria-hidden="true">
             <div class="f"><span>New chats</span><span class="track"><i style="width:100%"></i></span><b>120</b></div>
             <div class="f"><span>Replied</span><span class="track"><i style="width:80%"></i></span><b>96</b></div>
@@ -471,17 +529,21 @@
           </div>
         </article>
         <article class="card s3">
-          <h3>Writes your replies.</h3><p>In your voice, from what the client actually said. You check it and tap to send.</p>
+          <p class="role">Reply teammate</p><h3>Writes your replies.</h3><p>In your voice, from what the client actually said. You check it and tap to send.</p>
           <div class="vis" aria-hidden="true"><div class="draft" style="box-shadow:none"><div class="to"><span class="av" style="background:var(--av2)">BK</span>Ben</div><div class="text">Got it, thanks Ben! I'll look through it tonight and send your plan by tomorrow noon.</div><div class="btns"><span class="mini-btn go">Send</span><span class="mini-btn alt">Edit</span></div></div></div>
         </article>
         <article class="card s2">
-          <h3>Tells you who to chase.</h3><p>A short list, with the reason for each person.</p>
+          <p class="role">Follow-up teammate</p><h3>Tells you who to chase.</h3><p>A short list, with the reason for each person.</p>
           <div class="vis chase" aria-hidden="true"><div><b>01</b>Priya: read your price, quiet 4 days</div><div><b>02</b>Sam: "let me think", last Friday</div></div>
         </article>
-        <article class="card s4 ink">
-          <p class="eyebrow">Build your own teammates</p>
-          <h3>Teammates for the jobs only your business has.</h3>
-          <p>Every business has its own jobs. On your setup call and after, we build your own teammates with you, on top of your brain.</p>
+        <article class="card s2">
+          <p class="role">To-do teammate</p><h3>Keeps every promise.</h3><p>Notes, to-dos and reminders, straight from your chats.</p>
+          <div class="vis chase" aria-hidden="true"><div><b>FRI</b>Send Ben his new plan</div><div><b>3 JAN</b>Mei Ling's birthday</div></div>
+        </article>
+        <article class="card s2 ink">
+          <p class="eyebrow">Your own teammates</p>
+          <h3>For the jobs only your business has.</h3>
+          <p>A booking teammate for a salon, a listings teammate for an agent. We build them with you.</p>
         </article>
       </div>
     </div>
@@ -516,7 +578,7 @@
       <div class="stick">
         <p class="eyebrow">Questions</p>
         <h2 id="faq-title">Straight answers.</h2>
-        <p>Anything else? Email <a href="mailto:thien@blueflameautomations.com" style="color:var(--sandstone-ink)">thien@blueflameautomations.com</a>.</p>
+        <p>The short version of what people ask before they start.</p>
         <a class="btn solid" href="https://app.midstone.cc/signup.html">Start free <span class="arrow" aria-hidden="true">→</span></a>
       </div>
       <div>
@@ -534,10 +596,9 @@
   <section id="signup" class="dark cta" aria-labelledby="signup-title">
     <div class="wrap">
       <p class="eyebrow">Get started</p>
-      <h2 id="signup-title">See who's waiting on you today.</h2>
-      <p class="sub">Free during early access. About 15 minutes, plus a short setup call with Thien.</p>
+      <h2 id="signup-title">Your team is ready when you are.</h2>
+      <p class="sub">Free during early access. Sign up in a few minutes, then Thien sets it up with you on a short call.</p>
       <a class="btn light" href="https://app.midstone.cc/signup.html">Start free <span class="arrow" aria-hidden="true">→</span></a>
-      <p class="small">Questions? Email <a href="mailto:thien@blueflameautomations.com">thien@blueflameautomations.com</a></p>
     </div>
   </section>
 </main>
